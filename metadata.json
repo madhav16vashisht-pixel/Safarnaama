@@ -1,0 +1,13 @@
+{
+  "name": "Safarnaama",
+  "description": "A comprehensive travel platform for planning, booking, and spiritual tourism, featuring an AI travel assistant named Ghumakkad Baba.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI-powered trip guidance",
+    "Curated travel packages",
+    "Blogging community",
+    "Real-time weather insights"
+  ]
+}
