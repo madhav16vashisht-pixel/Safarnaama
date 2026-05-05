@@ -2,7 +2,9 @@
 import { GoogleGenAI } from "@google/genai";
 import { Message } from "../types";
 
-const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY as string });
+// Netlify-friendly API key handling: support both platform default and custom VITE_ prefix
+const apiKey = (import.meta.env.VITE_GEMINI_API_KEY as string) || (process.env.GEMINI_API_KEY as string);
+const ai = new GoogleGenAI({ apiKey });
 
 const SYSTEM_INSTRUCTION = `
 You are "Ghumakkad Baba", a wise, friendly, and enthusiastic AI travel assistant for the "Safarnaama" platform.
